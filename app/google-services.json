@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "1053721858025",
+    "project_id": "campusfind-d2ffe",
+    "storage_bucket": "campusfind-d2ffe.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1053721858025:android:140bfc1cb3fe773d1c8578",
+        "android_client_info": {
+          "package_name": "com.campus.find"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA2R8t9hop2yXP2SPVCgrB76mmX_jcloD0"
+        },
+        {
+          "current_key": "AIzaSyBuWycDYT8oXzYfObl4G8b4vHwYX7brKYo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1053721858025:android:68a4cc68baf123d41c8578",
+        "android_client_info": {
+          "package_name": "com.example.ca4"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA2R8t9hop2yXP2SPVCgrB76mmX_jcloD0"
+        },
+        {
+          "current_key": "AIzaSyBuWycDYT8oXzYfObl4G8b4vHwYX7brKYo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
